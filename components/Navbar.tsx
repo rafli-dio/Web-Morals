@@ -94,7 +94,7 @@ export default function Navbar() {
     },
     {
       name: 'YouTube',
-      url: 'https://youtube.com',
+      url: 'https://youtu.be/2UuN4h1gJMA?si=7BR3W6hsvL8wtllR',
       hoverColor: 'hover:text-[#FF0000] hover:drop-shadow-[0_0_8px_rgba(255,0,0,0.6)]',
       icon: (
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
