@@ -74,7 +74,7 @@ export default function Navbar() {
   const socialLinks = [
     {
       name: 'Spotify',
-      url: 'https://open.spotify.com',
+      url: 'https://open.spotify.com/artist/6dWrMtVag5SHRVzPtFAx4q?si=-LTnsDiTQ4eTnkMflZwf-A',
       hoverColor: 'hover:text-[#1DB954] hover:drop-shadow-[0_0_8px_rgba(29,185,84,0.6)]',
       icon: (
         <svg className="w-5 h- fill-current" viewBox="0 0 24 24">
@@ -84,7 +84,7 @@ export default function Navbar() {
     },
     {
       name: 'Instagram',
-      url: 'https://instagram.com',
+      url: 'https://www.instagram.com/morals.in.me/',
       hoverColor: 'hover:text-[#E1306C] hover:drop-shadow-[0_0_8px_rgba(225,48,108,0.6)]',
       icon: (
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
@@ -184,7 +184,7 @@ export default function Navbar() {
                 </div>
                 
                 <Link 
-                  href="/music" 
+                  href="https://open.spotify.com/artist/6dWrMtVag5SHRVzPtFAx4q?si=-LTnsDiTQ4eTnkMflZwf-A" 
                   className="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-bold uppercase tracking-wider text-white rounded-full group bg-gradient-to-br from-brand to-purple-600 group-hover:from-brand group-hover:to-purple-600 hover:text-white dark:text-white focus:ring-2 focus:outline-none focus:ring-brand/50 transition-all duration-300 shadow-[0_4px_15px_rgba(129,60,108,0.3)] hover:shadow-[0_4px_25px_rgba(129,60,108,0.6)]"
                 >
                   <span className="relative px-5 py-2.5 transition-all ease-in duration-300 bg-black rounded-full group-hover:bg-opacity-0 font-bold">

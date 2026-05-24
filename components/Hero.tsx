@@ -37,13 +37,13 @@ export default function Hero() {
       <div className="absolute z-[2] bottom-[20%] left-[-8%] w-[260px] h-[260px] rounded-full bg-brand/5 blur-[100px] pointer-events-none" />
 
       {/* ── Main content ── */}
-      <div className="relative z-10 w-full max-w-6xl mx-auto px-5 sm:px-8 md:px-10 flex flex-col md:flex-row items-center gap-6 md:gap-10 h-full pt-[60px]">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-5 sm:px-8 md:px-10 flex flex-col lg:flex-row items-center gap-6 lg:gap-10 h-full pt-[60px]">
 
         {/* LEFT: Text */}
-        <div className="flex-1 flex flex-col justify-center items-center md:items-start text-center md:text-left pt-4 md:pt-0">
+        <div className="flex-1 flex flex-col justify-center items-center lg:items-start text-center lg:text-left pt-4 lg:pt-0">
 
           {/* Genre badge — static, no ping */}
-          <div className="inline-flex items-center gap-2 mb-4 md:mb-5">
+          <div className="inline-flex items-center gap-2 mb-4 lg:mb-5">
             <div className="h-px w-6 bg-gradient-to-r from-transparent to-brand/60" />
             <span className="text-[7px] sm:text-[8px] font-black uppercase tracking-[0.35em] text-brand/80 bg-brand/8 border border-brand/20 px-3 py-1 rounded-full">
               Alternative · Rock · Surakarta
@@ -71,7 +71,7 @@ export default function Hero() {
           </p>
 
           {/* Divider */}
-          <div className="w-10 h-px bg-gradient-to-r from-brand to-[#e879b0] mb-4 md:mb-5 self-center md:self-start" />
+          <div className="w-10 h-px bg-gradient-to-r from-brand to-[#e879b0] mb-4 lg:mb-5 self-center lg:self-start" />
 
           {/* Description */}
           <p className="text-[9px] sm:text-[10px] text-gray-400 leading-relaxed max-w-xs md:max-w-sm mb-5 md:mb-7">
@@ -98,7 +98,7 @@ export default function Hero() {
           </div>
 
           {/* Stat strip — desktop only, static */}
-          <div className="hidden md:flex items-center gap-5 mt-7 pt-5 border-t border-white/5 w-full">
+          <div className="hidden lg:flex items-center gap-5 mt-7 pt-5 border-t border-white/5 w-full">
             {[
               { label: 'Est.', value: '2025' },
               { label: 'Genre', value: 'Alt-Rock' },
@@ -113,7 +113,7 @@ export default function Hero() {
         </div>
 
         {/* RIGHT: Band photo */}
-        <div className="w-full md:w-[52%] lg:w-[55%] flex-shrink-0 flex items-center justify-center">
+        <div className="w-full lg:w-[52%] xl:w-[55%] flex-shrink-0 flex items-center justify-center pt-8 lg:pt-0 pb-16 lg:pb-0">
           <div className="relative w-full group">
 
             {/* Outer glow border — static */}
@@ -121,7 +121,7 @@ export default function Hero() {
 
             {/* Photo container */}
             <div className="relative rounded-2xl overflow-hidden border border-white/8 bg-black shadow-[0_24px_70px_rgba(0,0,0,0.85)]">
-              <div className="relative w-full aspect-[16/9] max-h-[28vh] sm:max-h-[32vh] md:max-h-[45vh] lg:max-h-none">
+              <div className="relative w-full aspect-[16/9] max-h-[35vh] sm:max-h-[40vh] md:max-h-[50vh] lg:max-h-none">
                 <Image
                   src="/images/hero-band.png"
                   alt="Morals Band"

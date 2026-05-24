@@ -10,8 +10,8 @@ export default function Discography() {
     duration: '02:51',
     coverGradient: 'from-brand/70 to-purple-950/80',
     coverImage: '/images/artwork-wacana.jpg',
-    spotifyUrl: 'https://open.spotify.com/track/YOUR_TRACK_ID', // 
-    youtubeUrl: 'https://youtube.com/watch?v=YOUR_VIDEO_ID',     // 
+    spotifyUrl: 'https://open.spotify.com/track/3yMLjy0PAqBMaYeuI7WJBH?si=12a3889f8e66402b', // 
+    youtubeUrl: 'https://youtu.be/2UuN4h1gJMA?si=7BR3W6hsvL8wtllR',     // 
   };
 
   return (
@@ -31,11 +31,11 @@ export default function Discography() {
 
       {/* SINGLE FEATURED CARD - SIDE-BY-SIDE */}
       <div className="relative z-10 max-w-3xl w-full mx-auto bg-neutral-900/40 backdrop-blur-sm border border-white/5 rounded-3xl p-4 sm:p-5 md:p-6 shadow-[0_20px_50px_rgba(0,0,0,0.8)] max-h-[calc(100vh-120px)] overflow-y-auto">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-center">
           
           {/* Left Column: CD/Vinyl Cover Mockup */}
-          <div className="col-span-1 md:col-span-5 w-full flex justify-center">
-            <div className="relative w-[180px] sm:w-[200px] md:w-full md:max-w-[220px] aspect-square rounded-2xl overflow-hidden border border-white/10 group shadow-lg bg-neutral-950 flex items-center justify-center">
+          <div className="col-span-1 lg:col-span-5 w-full flex justify-center">
+            <div className="relative w-[180px] sm:w-[220px] lg:w-full lg:max-w-[220px] aspect-square rounded-2xl overflow-hidden border border-white/10 group shadow-lg bg-neutral-950 flex items-center justify-center">
               
               {/* Vinyl Record Behind Sleeve */}
               <div className="absolute top-1/2 left-1/2 -translate-y-1/2 w-4/5 h-4/5 rounded-full bg-neutral-950 border border-neutral-800 flex items-center justify-center -z-10 transition-transform duration-500 ease-out group-hover:translate-x-6 animate-[spin_10s_linear_infinite] pointer-events-none">
@@ -76,10 +76,10 @@ export default function Discography() {
           </div>
 
           {/* Right Column: Song Details & Listen Buttons */}
-          <div className="col-span-1 md:col-span-7 flex flex-col text-left w-full">
+          <div className="col-span-1 lg:col-span-7 flex flex-col text-left w-full mt-4 lg:mt-0 items-center lg:items-start text-center lg:text-left">
             
             {/* Title & Badge */}
-            <div className="flex items-center space-x-2.5 mb-1.5">
+            <div className="flex items-center justify-center lg:justify-start space-x-2.5 mb-1.5">
               <h3 className="text-sm sm:text-base md:text-lg font-black uppercase text-white tracking-wider">
                 {currentTrack.title}
               </h3>
@@ -94,7 +94,7 @@ export default function Discography() {
             </p>
             
             {/* Explanation / Description */}
-            <p className="text-gray-300 text-[10px] sm:text-[11px] tracking-wide leading-relaxed mb-6 border-l-2 border-brand/50 pl-3">
+            <p className="text-gray-300 text-[10px] sm:text-[11px] tracking-wide leading-relaxed mb-6 border-l-2 lg:border-l-2 border-transparent lg:border-brand/50 pl-0 lg:pl-3 max-w-lg lg:max-w-none mx-auto lg:mx-0">
               Single debut perdana kami yang menggabungkan distorsi rock alternatif agresif dengan lirik mendalam tentang kejujuran dan keresahan jiwa. Tersedia di seluruh platform streaming digital.
             </p>
 

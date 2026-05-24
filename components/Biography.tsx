@@ -19,11 +19,11 @@ export default function Biography() {
       <div className="absolute -bottom-10 -right-16 w-[300px] h-[300px] rounded-full bg-purple-800/8 blur-[110px] pointer-events-none" />
 
       {/* ── Main container: strictly bounded, never overflows ── */}
-      <div className="relative z-10 w-full h-full flex flex-col md:flex-row pt-[60px]">
+      <div className="relative z-10 w-full h-full flex flex-col lg:flex-row pt-[60px]">
 
         {/* ── PHOTO PANEL ─────────────────────────────────────── */}
         {/* Mobile: fixed 140px tall strip at top. Desktop: full left half */}
-        <div className="relative flex-1 md:w-[55%] flex flex-col justify-center bg-neutral-950 px-5 sm:px-6 md:px-8 py-4 md:py-0 overflow-hidden">
+        <div className="relative flex-1 lg:w-[55%] flex flex-col justify-center bg-neutral-950 px-5 sm:px-6 md:px-8 py-4 lg:py-0 overflow-hidden">
           {/* z-0: base image layer */}
           <Image
             src="/images/hero-band.png"
@@ -34,12 +34,12 @@ export default function Biography() {
           />
 
           {/* z-10: gradient overlays — must be above image */}
-          <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/90 via-black/30 to-black/50 md:bg-gradient-to-r md:from-black/40 md:via-black/15 md:to-black/85" />
+          <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/90 via-black/30 to-black/50 lg:bg-gradient-to-r lg:from-black/40 lg:via-black/15 lg:to-black/85" />
           <div className="absolute inset-0 z-10 bg-[radial-gradient(ellipse_at_bottom_left,rgba(129,60,108,0.22)_0%,transparent_65%)]" />
 
 
           {/* ── Top-right: Year stamp (desktop only) ── */}
-          <div className="hidden md:flex absolute top-5 right-14 z-[100] flex-col items-end">
+          <div className="hidden lg:flex absolute top-5 right-14 z-[100] flex-col items-end">
             <span className="text-[8px] font-black uppercase tracking-[0.2em] text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)]">
               Since
             </span>
@@ -49,13 +49,13 @@ export default function Biography() {
           </div>
 
           {/* ── Decorative corner brackets (desktop only) ── */}
-          <div className="hidden md:block absolute top-4 left-4 z-20 w-5 h-5 border-t-2 border-l-2 border-brand/50 rounded-tl" />
-          <div className="hidden md:block absolute top-4 right-4 z-20 w-5 h-5 border-t-2 border-r-2 border-brand/50 rounded-tr" />
-          <div className="hidden md:block absolute bottom-4 left-4 z-20 w-5 h-5 border-b-2 border-l-2 border-brand/50 rounded-bl" />
-          <div className="hidden md:block absolute bottom-4 right-4 z-20 w-5 h-5 border-b-2 border-r-2 border-brand/50 rounded-br" />
+          <div className="hidden lg:block absolute top-4 left-4 z-20 w-5 h-5 border-t-2 border-l-2 border-brand/50 rounded-tl" />
+          <div className="hidden lg:block absolute top-4 right-4 z-20 w-5 h-5 border-t-2 border-r-2 border-brand/50 rounded-tr" />
+          <div className="hidden lg:block absolute bottom-4 left-4 z-20 w-5 h-5 border-b-2 border-l-2 border-brand/50 rounded-bl" />
+          <div className="hidden lg:block absolute bottom-4 right-4 z-20 w-5 h-5 border-b-2 border-r-2 border-brand/50 rounded-br" />
 
           {/* ── Vertical text watermark — desktop only ── */}
-          <div className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 flex-col items-center gap-1">
+          <div className="hidden lg:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 flex-col items-center gap-1">
             <div className="w-px h-10 bg-gradient-to-b from-transparent to-brand/50" />
             <span
               className="text-[7px] font-black uppercase tracking-[0.4em] text-white/30 select-none drop-shadow-[0_1px_3px_rgba(0,0,0,1)]"
@@ -67,7 +67,7 @@ export default function Biography() {
           </div>
 
           {/* ── Bottom: Stats row + location (desktop only) ── */}
-          <div className="hidden md:flex absolute bottom-0 left-0 right-0 z-20 px-5 py-4 items-end justify-between bg-gradient-to-t from-black/80 to-transparent">
+          <div className="hidden lg:flex absolute bottom-0 left-0 right-0 z-20 px-5 py-4 items-end justify-between bg-gradient-to-t from-black/80 to-transparent">
             {/* Stats */}
             <div className="flex gap-5">
               {[
@@ -98,7 +98,7 @@ export default function Biography() {
           </div>
 
           {/* ── Mobile: minimal bottom label ── */}
-          <div className="md:hidden absolute bottom-2 left-3 right-3 z-20 flex items-center justify-between">
+          <div className="lg:hidden absolute bottom-2 left-3 right-3 z-20 flex items-center justify-between">
             <div className="flex gap-3">
               {[{ v: '2025', l: 'Est.' }, { v: 'SOC', l: 'Origin' }].map((s) => (
                 <div key={s.l} className="flex items-baseline gap-1">
@@ -112,10 +112,10 @@ export default function Biography() {
         </div>
 
         {/* ── TEXT PANEL ──────────────────────────────────────── */}
-        <div className="relative flex-1 md:w-1/2 flex flex-col justify-center bg-neutral-950 px-5 sm:px-6 md:px-8 py-4 md:py-0 overflow-hidden">
+        <div className="relative flex-1 lg:w-1/2 flex flex-col justify-center bg-neutral-950 px-5 sm:px-6 md:px-8 py-8 lg:py-0 overflow-hidden">
 
           {/* Mobile-only stats strip */}
-          <div className="flex md:hidden gap-4 mb-3">
+          <div className="flex lg:hidden gap-4 mb-3">
             {[{ v: '2025', l: 'Est.' }, { v: '1', l: 'Single' }, { v: 'SOC', l: 'Origin' }].map((s) => (
               <div key={s.l} className="flex flex-col">
                 <span className="text-sm font-black text-white leading-none">{s.v}</span>
